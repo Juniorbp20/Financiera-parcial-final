@@ -110,6 +110,32 @@ table.stats th, table.stats td { text-align: left; padding: 6px 4px; border-bott
 table.stats td:last-child, table.stats th:last-child { text-align: right; }
 .muted { color: var(--muted); }
 
+/* pistas, errores comunes y modo guiado */
+.hint, .tip {
+  border-radius: 10px; padding: 8px 14px; margin-top: 12px; font-size: .95rem;
+  background: var(--bg); border: 1px solid var(--line);
+}
+.hint { border-left: 4px solid var(--brand); }
+.tip { border-left: 4px solid var(--bad); margin-top: 10px; }
+.hint ol, .tip ul { margin: 6px 0 4px; padding-left: 20px; }
+.badge.origen { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); }
+.gstep { border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin-top: 12px; }
+.gstep p { margin: 6px 0; }
+.gstep.done { background: var(--bg); }
+.gstep.current { border: 2px solid var(--brand); }
+.gstep .inp { display: flex; gap: 8px; align-items: center; margin: 8px 0; }
+.gstep .inp input { flex: 1; min-width: 0; font-size: 1.1rem; }
+.gstep .unit { color: var(--muted); min-width: 3.2rem; }
+
+/* modo examen */
+.reloj { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 1.1rem; color: var(--ink); }
+.reloj.urgente { color: var(--bad); }
+details.rev { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin-bottom: 10px; }
+details.rev.ok { border-left: 4px solid var(--ok); }
+details.rev.bad { border-left: 4px solid var(--bad); }
+details.rev summary { cursor: pointer; }
+details.rev .verdict { margin: 4px 0; }
+
 @media (min-width: 560px) {
   .field { grid-template-columns: 200px 1fr; align-items: center; }
 }
